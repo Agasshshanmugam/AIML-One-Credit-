@@ -1,0 +1,26 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start Portfolio Server",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"http.server",
+				"8000"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Push to GitHub",
+			"type": "shell",
+			"command": "bash",
+			"args": [
+				"-c",
+				"cd c:\\Users\\sysytem\\Documents\\port && git config --global user.name 'Agasshshanmugam' && git config --global user.email 'agasshshanmugam@gmail.com' && git init && git add . && git commit -m 'Animated React Portfolio - Agassh S | B.E AIML Student at K.S.Rangasamy College of Technology' && git remote add origin https://github.com/Agasshshanmugam/AIML-One-Credit-.git 2>/dev/null || true && git branch -M main && git push -u origin main"
+			],
+			"isBackground": false
+		}
+	]
+}
